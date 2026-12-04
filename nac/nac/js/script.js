@@ -176,7 +176,7 @@ document.addEventListener("DOMContentLoaded", () => {
     footerCampus: "Instituto Federal do Sul de Minas Gerais • Campus Machado",
   };
 
-  const clone = (obj) => (obj === undefined ? undefined : JSON.parse(JSON.stringify(obj));
+  const clone = (obj) => (obj === undefined ? undefined : JSON.parse(JSON.stringify(obj)));
 
   const defaultState = () => ({
     site: {
